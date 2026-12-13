@@ -1,8 +1,8 @@
 ## Olá, eu sou o Elivan 👋
 
-Desenvolvedor Front-end com foco em UI/UX. Trabalho do protótipo ao código: desenho as telas no Figma e transformo em interfaces em Vue.js, com atenção a usabilidade, acessibilidade e performance.
+Desenvolvedor Front-end com foco em UI/UX. Trabalho do protótipo ao código: desenho as telas no Figma e transformo em interfaces web, com atenção a usabilidade, acessibilidade e performance.
 
-- 💼 Desenvolvedor Front-end: crio interfaces, mantenho o design system do produto e participo das decisões de produto
+- 💼 Desenvolvedor Front-end: crio interfaces e mantenho o design system do produto
 - 🎓 Formado em Análise e Desenvolvimento de Sistemas pelo IFSP
 - 📍 Guarulhos/SP
 
