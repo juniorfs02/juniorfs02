@@ -1,28 +1,29 @@
-### Olá pessoa, tudo bem? 👋
+## Olá, eu sou o Elivan 👋
 
-- 🏫 Esudante de Análise e Desenvolvimento de Sistemas
-- 🌱 Aprendendo Angular
-- 💼 Experiência em Logística
+Desenvolvedor Front-end com foco em UI/UX. Trabalho do protótipo ao código: desenho as telas no Figma e transformo em interfaces em Vue.js, com atenção a usabilidade, acessibilidade e performance.
 
-<div align="center">
-  <a href="https://github.com/juniorfs02">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=juniorfs02&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juniorfs02&layout=compact&langs_count=7&theme=midnight-purple"/>
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="JR-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="JR-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="JR-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="JR-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="JR-Php" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
-</div>
-  
-  <br>
-  
-<div>
-  <a href="https://discord.gg/RDdpxSRX" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:junior_silwa@hotmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/elivan-ferreira/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
- 
-</div>
+- 💼 Desenvolvedor Front-end: crio interfaces, mantenho o design system do produto e participo das decisões de produto
+- 🎨 Prototipei a reformulação completa de um aplicativo mobile, do Figma à entrega
+- 🤖 Uso IA generativa no dia a dia e já integrei a API da OpenAI em uma aplicação própria
+- 🎓 Formado em Análise e Desenvolvimento de Sistemas pelo IFSP
+- 📍 Guarulhos/SP
+
+### 🛠️ Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vue,js,html,css,bootstrap,php,laravel,react,firebase&perline=9" alt="Vue.js, JavaScript, HTML, CSS, Bootstrap, PHP, Laravel, React, Firebase" />
+</p>
+
+**Design e ferramentas:**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,git,github&perline=4" alt="Figma, Photoshop, Git, GitHub" />
+</p>
+
+### 🚧 Em construção
+
+Estou organizando aqui meus projetos no formato **protótipo → código**: o problema, o protótipo no Figma, a implementação e o resultado.
+
+### 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Elivan%20Junior-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elivan-junior/)
