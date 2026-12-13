@@ -3,8 +3,6 @@
 Desenvolvedor Front-end com foco em UI/UX. Trabalho do protótipo ao código: desenho as telas no Figma e transformo em interfaces em Vue.js, com atenção a usabilidade, acessibilidade e performance.
 
 - 💼 Desenvolvedor Front-end: crio interfaces, mantenho o design system do produto e participo das decisões de produto
-- 🎨 Prototipei a reformulação completa de um aplicativo mobile, do Figma à entrega
-- 🤖 Uso IA generativa no dia a dia e já integrei a API da OpenAI em uma aplicação própria
 - 🎓 Formado em Análise e Desenvolvimento de Sistemas pelo IFSP
 - 📍 Guarulhos/SP
 
