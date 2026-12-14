@@ -9,7 +9,7 @@ Desenvolvedor Front-end com foco em UI/UX. Trabalho do protótipo ao código: de
 ### 🛠️ Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vue,js,html,css,bootstrap,php,laravel,react,firebase&perline=9" alt="Vue.js, JavaScript, HTML, CSS, Bootstrap, PHP, Laravel, React, Firebase" />
+  <img src="https://skillicons.dev/icons?i=vue,js,html,css,bootstrap,php,laravel,react,firebase&perline=9" alt="Vue.js, JavaScript, HTML, CSS, Bootstrap, PHP, React, Firebase" />
 </p>
 
 **Design e ferramentas:**
