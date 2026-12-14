@@ -18,9 +18,6 @@ Desenvolvedor Front-end com foco em UI/UX. Trabalho do protótipo ao código: de
   <img src="https://skillicons.dev/icons?i=figma,ps,git,github&perline=4" alt="Figma, Photoshop, Git, GitHub" />
 </p>
 
-### 🚧 Em construção
-
-Estou organizando aqui meus projetos no formato **protótipo → código**: o problema, o protótipo no Figma, a implementação e o resultado.
 
 ### 📫 Contato
 
