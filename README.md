@@ -21,4 +21,4 @@ Desenvolvedor Front-end com foco em UI/UX. Trabalho do protótipo ao código: de
 
 ### 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Elivan%20Junior-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elivan-junior/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Elivan%20Junior-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elivan-junior/) [![E-mail](https://img.shields.io/badge/E--mail-elivan__junior%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:elivan_junior@outlook.com)
